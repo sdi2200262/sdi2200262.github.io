@@ -3,7 +3,7 @@ export const profile = {
   github: 'https://github.com/sdi2200262',
   email: 'haidemenoss@gmail.com',
   discord: 'cobuter_man',
-  description: 'A place for my projects, research, and writing.',
+  description: 'A place for my projects and research.',
   commentsRepo: 'sdi2200262/sdi2200262.github.io',
 };
 export const href = (path = '') => `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${path.replace(/^\//, '')}`;
@@ -15,7 +15,6 @@ export const formatDate = (date: Date) => new Intl.DateTimeFormat('en-GB', {
 export const homeSections = [
   { id: 'projects', label: 'Projects', path: 'projects/' },
   { id: 'research', label: 'Research', path: 'research/' },
-  { id: 'writing', label: 'Writing', path: 'writing/' },
 ] as const;
 
 // Page copy is shared with RSS and llms.txt.

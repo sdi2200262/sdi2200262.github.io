@@ -39,8 +39,7 @@ export default function About() {
       </p>
       <p>
         Here I share <a href={href('projects/')}>projects</a> I’m proud of, from APM to a few small tools I built for
-        my own work, and <a href={href('research/')}>research</a> I’ve authored or contributed to. I also publish my
-        {' '}<a href={href('writing/')}>writing</a> on software, AI, and whatever else holds my attention.
+        my own work, and <a href={href('research/')}>research</a> I’ve authored or contributed to.
       </p>
       {/* Every definition sits in one grid cell, so the note keeps the height of the longest and nothing shifts. */}
       <Note id="about-note" active={!!active} wave={draw?.note}>

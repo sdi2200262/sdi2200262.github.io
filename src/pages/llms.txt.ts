@@ -13,7 +13,7 @@ export async function GET({ site }: APIContext) {
 
 ## Pages
 
-- [Home](${url('')}): Introduction, selected projects, research, writing, and contact details.
+- [Home](${url('')}): Introduction and contact details.
 ${homeSections.map(section => `- [${section.label}](${url(section.path)}): ${pageIntros[section.id]}`).join('\n')}
 - [RSS](${url('rss.xml')}): Full-text feed of published writing.
 
