@@ -8,6 +8,12 @@ export const projects = [
     "website": "https://agentic-project-management.dev"
   },
   {
+    "name": "apm-atlassian",
+    "description": "Team collaboration for APM through Confluence, Jira and Bitbucket.",
+    "url": "https://github.com/sdi2200262/apm-atlassian",
+    "category": "APM customization"
+  },
+  {
     "name": "Context Awareness for Agents",
     "description": "Tells your agent how much of its context window it has used, with threshold reminders.",
     "url": "https://github.com/sdi2200262/context-awareness-for-agents",
