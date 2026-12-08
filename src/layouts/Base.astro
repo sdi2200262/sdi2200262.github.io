@@ -18,9 +18,9 @@ const { title, description = profile.description } = Astro.props;
     <meta name="description" content={description} />
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
     <link rel="icon" type="image/svg+xml" href={href('favicon.svg')} />
-    <link rel="alternate" type="application/rss+xml" title={`${profile.name} — Writing`} href={href('rss.xml')} />
     <meta property="og:title" content={title || profile.name} />
     <meta property="og:description" content={description} />
+    <meta property="og:image" content={new URL(href('images/cobuter-man.png'), Astro.site)} />
     <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
     <meta property="og:type" content="website" />
     <script is:inline>

@@ -10,7 +10,6 @@ import { profile, href } from '../config';
   <section class="intro" aria-labelledby="intro-name">
     <div class="portrait-frame"><PortraitOutline client:load /><img class="portrait" src={href('images/cobuter-man.png')} alt="CobuterMan, a suited figure with a computer monitor for a head" width="550" height="512" fetchpriority="high" /></div>
     <h1 id="intro-name">{profile.name}</h1>
-    <p>{profile.description}</p>
     <Contact compact />
   </section>
   <DrawnRule variant={0} />
