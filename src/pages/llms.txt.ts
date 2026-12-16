@@ -23,7 +23,7 @@ Software engineer particularly interested in Human-Computer Interaction (HCI) â€
 
 Main side project is [Agentic Project Management (APM)](${projects[0].url}), an open-source framework for AI-assisted software engineering where multiple AI agents work together as a team in a spec-driven workflow, designed to preserve the userâ€™s agency and authority over the software being built. Started during undergraduate studies, it became the subject of a BSc thesis presenting a reproducible methodology for evaluating frameworks of its kind and a case study with twelve developers.
 
-Currently working as a software engineer building a new proprietary suite of business software (sales, B2B ordering, and warehouse management) to replace a legacy system, along with the infrastructure and tooling around it.
+Currently working with a team on a large-scale effort to replace legacy proprietary business software with a new application suite (sales, B2B ordering, and warehouse management), along with the infrastructure and tooling around it.
 
 ## Pages
 

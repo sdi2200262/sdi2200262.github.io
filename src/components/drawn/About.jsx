@@ -34,13 +34,14 @@ export default function About() {
         with twelve developers.
       </p>
       <p>
-        Currently, I’m working as a software engineer building a new proprietary suite of business software (sales,
-        B2B ordering, and warehouse management) to replace a legacy system, along with the infrastructure and tooling
-        around it.
+        Currently, I’m working with a team on a large-scale effort to replace legacy proprietary business software with
+        a new application suite (sales, B2B ordering, and warehouse management), along with the infrastructure and
+        tooling around it.
       </p>
       <p>
         Here I share <a href={href('projects/')}>projects</a> I’m proud of, from APM to a few small tools I built for
-        my own work, and <a href={href('research/')}>research</a> I’ve authored or contributed to.
+        my own work, and <a href={href('research/')}>research</a> I’ve authored or contributed to. If you’d like to
+        chat about any of this, feel free to reach out via the contact details above.
       </p>
       {/* Every definition sits in one grid cell, so the note keeps the height of the longest and nothing shifts. */}
       <Note id="about-note" active={!!active} wave={draw?.note}>
