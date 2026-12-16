@@ -34,8 +34,9 @@ export default function About() {
         with twelve developers.
       </p>
       <p>
-        Currently, I’m working on a project to modernize and extend a proprietary suite of business software (CRM,
-        warehouse management, order processing, etc.). So far, that mostly means untangling a lot of legacy code.
+        Currently, I’m working as a software engineer building a new proprietary suite of business software (sales,
+        B2B ordering, and warehouse management) to replace a legacy system, along with the infrastructure and tooling
+        around it.
       </p>
       <p>
         Here I share <a href={href('projects/')}>projects</a> I’m proud of, from APM to a few small tools I built for
